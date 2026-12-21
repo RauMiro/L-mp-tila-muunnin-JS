@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lämpötilamuunnin</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 20px;
+        }
+        .virhe {
+            color: #c00000;
+        }
+        .tulos {
+            color: #006000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Lämpötilamuunnin</h1>
+
+    <select id="suunta">
+        <option value="CtoF">Celcius -&gt; Fahrenheit</option>
+        <option value="FtoC">Fahrenheit -&gt; Celcius</option>
+    </select>
+    <br>
+
+    <label for="lampotila">Syötä lämpötila:</label>
+    <br>
+    <input type="text" id="lampotila">
+    <button type="button" id="muunna">Muunna</button>
+    <br>
+
+    <input type="radio" id="des1" name="desimaalit" value="1" checked>
+    <label for="des1">1 desimaali</label><br>
+    <input type="radio" id="des2" name="desimaalit" value="2">
+    <label for="des2">2 desimaali</label><br>
+    <input type="radio" id="des3" name="desimaalit" value="3">
+    <label for="des3">3 desimaali</label><br>
+
+    <p id="vastaus"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
